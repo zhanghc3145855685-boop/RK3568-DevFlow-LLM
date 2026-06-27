@@ -1,0 +1,7 @@
+# Docker build context: keep sysroot (required for COPY)
+build-*
+!sysroot/
+staging
+ota
+.git
+*.tar.gz

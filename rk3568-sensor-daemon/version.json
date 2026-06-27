@@ -1,0 +1,6 @@
+{
+    "product": "rk3568-sensor-daemon",
+    "version": "1.0.3",
+    "build_date": "2026-06-26",
+    "description": "RK3568 MPU6050 sensor middleware with work-led status"
+}

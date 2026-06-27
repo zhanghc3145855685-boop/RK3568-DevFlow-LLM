@@ -1,0 +1,38 @@
+# Sysroot rsync exclude rules (KickPi / embedded Linux)
+# Keep shared libraries and linker; drop kernel modules and bulky non-link artifacts.
+
+# Kernel / firmware (large, not needed for userland link)
+**/modules/
+**/*.ko
+**/firmware/
+
+# Locales, docs, caches
+**/locale/
+**/man/
+**/doc/
+**/share/doc/
+**/share/man/
+**/share/locale/
+**/share/info/
+**/.cache/
+
+# Python / node / perl runtime trees (not needed for sensor_daemon link)
+**/python*/
+**/node_modules/
+**/perl/
+
+# Target-native compilers on board (never link against these)
+**/gcc/
+**/llvm-*/
+
+# systemd unit/runtime state under lib (keep *.so*)
+**/systemd/system/
+**/systemd/user/
+
+# Temporary and virtual
+**/tmp/
+**/run/
+**/.git/
+
+# Debug-only splits optional — keep main .so for link; skip dbgsym packages
+**/*-dbgsym/

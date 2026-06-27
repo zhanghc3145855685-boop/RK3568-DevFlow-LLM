@@ -1,0 +1,7 @@
+build-aarch64/
+build-aarch64-focal/
+build-host/
+staging/
+ota/
+sysroot/
+*.tar.gz

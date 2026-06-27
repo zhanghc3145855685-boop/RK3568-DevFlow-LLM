@@ -1,0 +1,7 @@
+/src/build-aarch64-cross/CMakeFiles/install/strip.dir
+/src/build-aarch64-cross/CMakeFiles/install/local.dir
+/src/build-aarch64-cross/CMakeFiles/install.dir
+/src/build-aarch64-cross/CMakeFiles/list_install_components.dir
+/src/build-aarch64-cross/CMakeFiles/rebuild_cache.dir
+/src/build-aarch64-cross/CMakeFiles/edit_cache.dir
+/src/build-aarch64-cross/CMakeFiles/sensor_daemon.dir
